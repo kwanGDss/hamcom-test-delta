@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "HwpAutomationApp/1.0.0": {
+        "runtime": {
+          "HwpAutomationApp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "HwpAutomationApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

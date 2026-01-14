@@ -1,0 +1,35 @@
+﻿<Window x:Class="HwpAutomationApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:HwpAutomationApp"
+        mc:Ignorable="d"
+        Title="HWP Automation Test" Height="450" Width="800">
+    <Grid Margin="16" AllowDrop="True" Drop="Window_Drop" DragOver="Window_DragOver">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,12">
+            <Button Content="Launch HWP" Width="140" Margin="0,0,12,0" Click="LaunchHwp_Click"/>
+            <Button Content="Open Document" Width="140" Margin="0,0,12,0" Click="OpenDocument_Click"/>
+            <Button Content="Create + Fill Table" Width="170" Click="CreateFillTable_Click"/>
+        </StackPanel>
+        <StackPanel Grid.Row="1" Margin="0,0,0,12">
+            <TextBlock Text="Chat Prompt" FontWeight="Bold" Margin="0,0,0,6"/>
+            <TextBox Name="PromptBox" Height="90" TextWrapping="Wrap"
+                     VerticalScrollBarVisibility="Auto"/>
+            <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
+                <Button Content="Send to OpenAI" Width="140" Click="SendPrompt_Click"/>
+                <CheckBox Name="ApplyPromptOnOpenCheck" Content="Apply prompt after open"
+                          Margin="12,2,0,0"/>
+            </StackPanel>
+        </StackPanel>
+        <TextBlock Grid.Row="2" Text="Log" FontWeight="Bold" Margin="0,0,0,6"/>
+        <TextBox Grid.Row="3" Name="LogBox" IsReadOnly="True" TextWrapping="Wrap"
+                 VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto"/>
+    </Grid>
+</Window>
